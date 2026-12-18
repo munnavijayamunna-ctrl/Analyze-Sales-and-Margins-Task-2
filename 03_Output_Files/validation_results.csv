@@ -1,0 +1,4 @@
+test_name,expected_result,observed_result,status
+Normal case,483 input rows; detail row count matches; summary has valid sales and profit,483 input rows; 483 detail rows; 79 summary rows,PASS
+Missing input case,Missing file should raise FileNotFoundError,FileNotFoundError raised as expected,PASS
+Invalid quantity case,Negative quantity should be detected as invalid,Negative quantity detected,PASS

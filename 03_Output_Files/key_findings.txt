@@ -1,0 +1,29 @@
+TASK 2 – KEY FINDINGS: SALES AND MARGINS
+
+1. Overall Performance
+- Total Net Sales: 699,180.00
+- Total Gross Profit: 244,662.88
+- Total Transactions Processed: 483
+- Returned Transactions: 39
+
+2. Category Performance
+- Home was the highest-performing category.
+- Home Net Sales: 190,450.00
+- Home Gross Profit: 68,606.18
+- Accessories recorded the lowest Net Sales: 155,730.00.
+
+3. Regional Performance
+- West recorded the highest Net Sales: 195,320.00.
+- West Gross Profit: 67,471.98.
+- South recorded the lowest Net Sales: 142,400.00.
+
+4. Validation Results
+- Normal case: PASS
+- Missing input case: PASS
+- Invalid quantity case: PASS
+- Total validation tests: 3
+- Passed: 3
+- Failed: 0
+
+Conclusion:
+The Home category and West region generated the highest net sales in their respective groups. All three validation tests passed.
